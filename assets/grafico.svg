@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="DejaVu Sans, sans-serif">
+<rect width="760" height="420" rx="18" fill="#0a1f14"/>
+<text x="24" y="40" fill="#4ade80" font-size="22" font-weight="bold">ARA 291 · tempo de tela por dia</text>
+<text x="24" y="64" fill="#86a98f" font-size="14">Semana da Nina (fictícia) · média 4h59/dia · meta 4h30/dia · equilíbrio 72/100</text>
+<rect x="78" y="112.2" width="64" height="237.8" rx="10" fill="#facc15"/>
+<text x="110" y="104.2" fill="#d9f99d" font-size="14" font-weight="bold" text-anchor="middle">5h00</text>
+<text x="110" y="374" fill="#86a98f" font-size="14" text-anchor="middle">seg</text>
+<rect x="158" y="122.5" width="64" height="227.5" rx="10" fill="#facc15"/>
+<text x="190" y="114.5" fill="#d9f99d" font-size="14" font-weight="bold" text-anchor="middle">4h47</text>
+<text x="190" y="374" fill="#86a98f" font-size="14" text-anchor="middle">ter</text>
+<rect x="238" y="91.6" width="64" height="258.4" rx="10" fill="#facc15"/>
+<text x="270" y="83.6" fill="#d9f99d" font-size="14" font-weight="bold" text-anchor="middle">5h26</text>
+<text x="270" y="374" fill="#86a98f" font-size="14" text-anchor="middle">qua</text>
+<rect x="318" y="136.0" width="64" height="214.0" rx="10" fill="#4ade80"/>
+<text x="350" y="128.0" fill="#d9f99d" font-size="14" font-weight="bold" text-anchor="middle">4h30</text>
+<text x="350" y="374" fill="#86a98f" font-size="14" text-anchor="middle">qui</text>
+<rect x="398" y="91.6" width="64" height="258.4" rx="10" fill="#facc15"/>
+<text x="430" y="83.6" fill="#d9f99d" font-size="14" font-weight="bold" text-anchor="middle">5h26</text>
+<text x="430" y="374" fill="#86a98f" font-size="14" text-anchor="middle">sex</text>
+<rect x="478" y="90.0" width="64" height="260.0" rx="10" fill="#facc15"/>
+<text x="510" y="82.0" fill="#d9f99d" font-size="14" font-weight="bold" text-anchor="middle">5h28</text>
+<text x="510" y="374" fill="#86a98f" font-size="14" text-anchor="middle">sáb</text>
+<rect x="558" y="143.9" width="64" height="206.1" rx="10" fill="#4ade80"/>
+<text x="590" y="135.9" fill="#d9f99d" font-size="14" font-weight="bold" text-anchor="middle">4h20</text>
+<text x="590" y="374" fill="#86a98f" font-size="14" text-anchor="middle">dom</text>
+<line x1="70" y1="136.0" x2="700" y2="136.0" stroke="#d9f99d" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="700" y="128.0" fill="#d9f99d" font-size="13" text-anchor="end">meta</text>
+</svg>
